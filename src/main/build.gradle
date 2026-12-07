@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+    id 'net.neoforged.moddev' version '1.0.21'
+}
+
+version = '1.0.0'
+group = 'com.watermod'
+
+base { archivesName = 'watermod' }
+
+neoForge {
+    version = '21.1.65'
+    parchment {
+        mappingsVersion = '2024.07.28'
+        minecraftVersion = '1.21'
+    }
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
